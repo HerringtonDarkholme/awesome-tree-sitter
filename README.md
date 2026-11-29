@@ -59,6 +59,7 @@ Tree-sitter is an incremental parsing system that produces concrete syntax trees
 - Analysis / navigation: https://github.com/zizmorcore/zizmor — static analysis via Tree-sitter.
 - Analysis / navigation: https://github.com/Goldziher/basemind — Code-map & code-search across 300+ languages built on tree-sitter: symbols, references, callers, and call graphs, served to AI agents over MCP.
 - Analysis / navigation: https://github.com/panbanda/omen — code-health analysis (complexity, tech debt, hotspots, clones) via Tree-sitter.
+- Analysis / navigation: [tolmap](https://github.com/onsager-ai/tolmap) – Uses Tree-sitter to map a codebase into districts and trace imports across files. The npm CLI runs on Linux x64.
 - Analysis / navigation: https://github.com/vinhnx/VTCode — terminal coding agent using tree-sitter-bash for fail-closed shell safety and bundled grammars for structural search.
 - Analysis / navigation: https://github.com/Whq02/MercuryCLI — open-source terminal coding agent bundling 57 web-tree-sitter WASM grammars for structural AstSearch and dry-run AstEdit rewrites.
 - Code highlighting: https://github.com/bearcove/arborium — Tree-sitter powered syntax colors.
