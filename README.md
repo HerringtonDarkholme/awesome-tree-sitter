@@ -62,6 +62,7 @@ Tree-sitter is an incremental parsing system that produces concrete syntax trees
 - Analysis / navigation: [tolmap](https://github.com/onsager-ai/tolmap) – Uses Tree-sitter to map a codebase into districts and trace imports across files. The npm CLI runs on Linux x64.
 - Analysis / navigation: https://github.com/vinhnx/VTCode — terminal coding agent using tree-sitter-bash for fail-closed shell safety and bundled grammars for structural search.
 - Analysis / navigation: https://github.com/Whq02/MercuryCLI — open-source terminal coding agent bundling 57 web-tree-sitter WASM grammars for structural AstSearch and dry-run AstEdit rewrites.
+- Analysis / navigation: [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) – Semantic code search for coding agents: the `ccc` CLI chunks source files at Tree-sitter syntax boundaries, embeds the chunks with a local or cloud model into sqlite-vec and re-indexes incrementally; also an agent skill and an MCP server.
 - Code highlighting: https://github.com/bearcove/arborium — Tree-sitter powered syntax colors.
 - Code manipulation: https://github.com/mizlan/iswap.nvim — swap nodes in NeoVim.
 - Code manipulation: https://github.com/nvim-treesitter/nvim-treesitter-textobjects — text objects from syntax nodes.
