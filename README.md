@@ -88,6 +88,7 @@ Tree-sitter is an incremental parsing system that produces concrete syntax trees
 - Secrets / security: https://github.com/trailofbits/buttercup — security-oriented parsing.
 - Secrets / security: https://github.com/noperator/slice — SAST using Tree-sitter queries.
 - Secrets / security: https://semgrep.dev/ — pattern-based SAST.
+- Secrets / security: https://github.com/Corgea/Sighthound — static vulnerability scanner with pattern and taint-flow rules over Tree-sitter.
 - Source code representation: https://github.com/IBM/tree-sitter-codeviews — code views from syntax trees.
 
 ## Tutorials
