@@ -50,6 +50,7 @@ Tree-sitter is an incremental parsing system that produces concrete syntax trees
 - NeoVim: https://github.com/nvim-treesitter/nvim-treesitter — Treesitter core (docs: https://neovim.io/doc/user/treesitter.html).
 - Notepad++: https://github.com/Thorium/NppTreeSitter — Tree-sitter highlighting, folding and code navigation plugin.
 - Pulsar: https://pulsar-edit.dev/ — Atom community fork with Tree-sitter support.
+- Skyed: https://github.com/skyaktech/skyed — small, native macOS text editor with Tree-sitter highlighting.
 - Zed: https://zed.dev/ — collaborative editor built on Tree-sitter.
 
 ## Tools
