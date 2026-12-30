@@ -43,6 +43,7 @@ Tree-sitter is an incremental parsing system that produces concrete syntax trees
 - Multi-language pack: https://github.com/xberg-io/tree-sitter-language-pack — 300+ pre-built grammars with unified bindings for Python, Node.js, Rust, Go, Java, Ruby, PHP, C#, and more.
 
 ## Editors
+- Clew: https://github.com/RutaTang/Clew — open-source Integrated Understanding Environment (IUE) for reading, exploring, and understanding code, with Tree-sitter highlighting and outlines.
 - Emacs: https://emacs-tree-sitter.github.io/ — Tree-sitter integration and modes.
 - Helix: https://github.com/helix-editor/helix — modal editor using Tree-sitter everywhere.
 - Lapce: https://lapce.dev/ — fast code editor with Tree-sitter highlighting.
